@@ -63,14 +63,20 @@
 
 ### Note:    
 When the help package generated we have changed few values in `values.yaml` such as
+```yaml
 replicaCount: 3
 
 image:
- repository: welcome-app
- tag: "1.0"
+  repository: welcome-app
+  tag: "1.0"
 
 service:
- type: NodePort 
- port: 8080
+  type: NodePort
+  port: 8080
 
-commented livenessProbe, readinessProbe
+# livenessProbe:
+#   ...
+
+# readinessProbe:
+#   ...
+```
