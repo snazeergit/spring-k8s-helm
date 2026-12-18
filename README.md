@@ -1,3 +1,6 @@
+## Get Started
+This is a simple `Spring Boot` application designed to be deployed using `Helm charts`.
+
 
 1. Start the Spring Boot application.
 
